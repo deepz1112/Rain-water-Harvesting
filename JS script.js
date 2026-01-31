@@ -30,25 +30,61 @@
 
 
 // Counter Application
-let count = 0;
-// Function Declaration
+let count=0;
+//Function Decleration
 function increase(){
-    count ++;
+    count++;
     document.getElementById('count').innerText=count;
 }
 function decrease(){
-    count--; 
+    count--;
     document.querySelector('#count').innerText=count;
 }
 function changebg(){
-    let r =Math.trunc(Math.random()*256);
-    let g =Math.trunc(Math.random()*256);
-    let b =Math.trunc(Math.random()*256);
-    const bodybg = document.querySelector('body');
-    bodybg.style.cssText =`background-color:rgb(${r} ${g} ${b})`;
+    let r=Math.trunc(Math.random()*256);
+    let g=Math.trunc(Math.random()*256);
+    let b=Math.trunc(Math.random()*256);
+    const bodybg= document.querySelector('body');
+    bodybg.style.cssText=`background-color:rgb(${r} ${g} ${b})`;
 
     const h2_bg=document.querySelector('#rgb');
-    h2_bg.innerHTML=`RGB: (${r} ${g} ${b})`;
+    h2_bg.innerHTML=`RGB:(${r} ${g} ${b})`
+}
+let page = document.getElementById("page");
+
+let savedTheme = localStorage.getItem("theme");
+
+if(savedTheme === "dark"){
+    page.style.backgroundColor = "black";
+    page.style.color = "white";
 }
 
+function toggleTheme(){
 
+    if(page.style.backgroundColor === "black"){
+
+        page.style.backgroundColor = "white";
+        page.style.color = "black";
+        localStorage.setItem("theme","light");
+
+    }
+    else{
+
+        page.style.backgroundColor = "black";
+        page.style.color = "white";
+        localStorage.setItem("theme","dark");
+
+    }
+
+}
+function toggleSubscribe() {
+    let btn = document.getElementById("subscribeBtn");
+
+    if (btn.innerText === "Subscribe") {
+        btn.innerText = "Unsubscribe";
+        alert("You are Subscribed");
+    } else {
+        btn.innerText = "Subscribe";
+        alert("You are Unsubscribed");
+    }
+}

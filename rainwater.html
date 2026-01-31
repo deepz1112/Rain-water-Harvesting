@@ -6,93 +6,107 @@
     <title>Document</title>
     <link rel="stylesheet" href="sheet.css">
 </head>
-<body>
+<body id="page">
     <header>
-        <h1> Rain Water Harvesting</h1>
-        <h4>A sustainable solution for Water conservation</h4>
+        <h1>Rain Water Harvesting</h1>
+        <h4>A Sustainable Solution for Water Conversation</h4>
     </header><br>
     <nav>
         <a href="#Intro">Introduction</a>
         <a href="#benefits">Benefits</a>
-        <a href="#RWH Set up">RWH set up</a>
-        <a href="#methods"> Methods</a>
-        <a href="#Challenges">Challenges</a>
+        <a href="#RWH Set-up">RWH Set Up</a>
+        <a href="#Methods">Methods</a>
+        <a href="#challenges">Challenges</a>
         <a href="#conclusion">Conclusion</a>
     </nav>
     <h2 id="count">0</h2>
     <button onclick="increase()">Increase</button>
     <button onclick="decrease()">Decrease</button><br>
     <h2 id="rgb">RGB:</h2>
-    <button onclick="changebg()">Click here for random BG</button>
+    <button onclick="changebg()">Click here for random BG</button><br>
+    <button onclick="toggleTheme()">Change Theme</button>><br>
+    <h2>Subscribe Toggle</h2>
+    <button id="subscribeBtn" onclick="toggleSubscribe()">Subscribe</button>
     <main>
-        <Section id="Intro">
-            <h2>Introduction</h2>
+        <section id="Intro">
+            <h3>Introduction</h3>
             <p>
-             As the global population continues to grow and climate change intensifies, the demand for freshwater resources is reaching unprecedented levels. Rainwater harvesting emerges as a practical and sustainable solution to address these challenges. By capturing and utilizing rainwater, we can mitigate water scarcity, reduce environmental impacts, and promote resilience in communities. This essay explores the benefits, methods, and challenges associated with rainwater harvesting, emphasizing its importance in the quest for sustainable water management.   
+               As the global population continues to grow and climate change intensifies, the demand for freshwater resources is reaching unprecedented levels. Rainwater harvesting emerges as a practical and sustainable solution to address these challenges. By capturing and utilizing rainwater, we can mitigate water scarcity, reduce environmental impacts, and promote resilience in communities. This essay explores the benefits, methods, and challenges associated with rainwater harvesting, emphasizing its importance in the quest for sustainable water management.
             </p>
-        </Section>
+            </section><br>
+            <section id="benefits">
+            <h3>Benefits of Rainwater Harvesting</h3>
+            <ol>
+                <li>Water Conservation: One of the most significant benefits of rainwater harvesting is its potential to conserve precious freshwater resources. By collecting rainwater from roofs or other surfaces, we reduce reliance on conventional water sources such as rivers, lakes, and groundwater. This not only alleviates pressure on these sources but also contributes to their preservation for future generations.
+                </li>
+                <li>Cost Savings: Rainwater harvesting systems can lead to substantial cost savings for households and businesses. Utilizing harvested rainwater for non-potable uses, such as irrigation and toilet flushing, reduces water bills. In some cases, the installation of rainwater harvesting systems may qualify for financial incentives or rebates, further enhancing cost-effectiveness.
+                </li>
+                <li>
+                     Environmental Impact: Harvesting rainwater helps reduce runoff and associated problems such as erosion, flooding, and pollution. By capturing rainwater before it enters stormwater systems, we can minimize the amount of polluted runoff that reaches water bodies. This reduces the risk of water contamination and protects aquatic ecosystems.
+                </li>
+                <li>
+                    Resilience and Self-Sufficiency: Rainwater harvesting enhances resilience and self-sufficiency, particularly in areas prone to water shortages or natural disasters. Having an independent water source can be crucial during droughts or emergencies when conventional supplies may be compromised. This independence also empowers communities to better manage their water resources and adapt to changing conditions.
+                </li>
+            </ol>
+            </section><br>
+            <section id="RWH Set-up">
+            <h3>Rainwater Harvesting System Set-up</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Wiy4LOhQcg4aCuzdgC7Mso-ItsTD7S2s6g&s">
+            <ol>
+                <li>ROOF SURFACE</li>
+                <li>GUTTER PROTECTION SCREENING</li>
+                <li>GUTTER</li>
+                <li>RAIN HEAD</li>
+                <li>FIRST-FLUSH DIVERTER</li>
+                <li>TANK SCREEN</li>
+                <li>RAINWATER TANKS</li>
+                <li>INSECT PROOF FLAP VALVE</li>
+                <li>AUTO-FILL SYSTEM</li>
+                <li>PUMP SYSTEM</li>
+                <li>IRRIGATION FILTER</li>
+                <li>WATER LEVEL INDICATOR</li>
+            </ol>
+        </section><br>
+        <section id="Methods">
+            <h3>Methods of Rainwater Harvesting</h3>
+            <ol>
+                <li>Rain Barrels: Rain barrels are a popular and accessible method for small-scale rainwater harvesting. Typically placed under downspouts, these barrels collect and store rainwater from rooftops. They are suitable for residential use and can be used for watering gardens, lawns, or washing vehicles.
+                </li>
+                <li> Cisterns: Cisterns are larger storage tanks designed for more extensive rainwater harvesting systems. They can be installed above or below ground and are used to store larger volumes of rainwater. Cisterns are often employed in agricultural or commercial settings, where substantial amounts of water are needed.
+                </li>
+                <li>
+                     Green Roofs: Green roofs, or living roofs, incorporate vegetation into building roofs to capture and utilize rainwater. The plants and soil on a green roof absorb and filter rainwater, which can then be collected and used for irrigation or other purposes. Green roofs also provide insulation and reduce the urban heat island effect.
+                </li>
+                <li>
+                    Permeable Pavements: Permeable pavements allow rainwater to pass through the surface and be absorbed into the ground. This method helps manage stormwater runoff and recharge groundwater supplies. It is often used in urban areas to reduce flooding and improve water infiltration.
+                </li>
+            </ol>
+        </section><br>
+        <section id="challenges">
+            <h3>Challenges and Considerations</h3>
+            <ol>
+                <li>
+                    Water Quality: One of the primary concerns with rainwater harvesting is ensuring water quality. Rainwater can be contaminated by debris, pollutants, or pathogens from collection surfaces. Effective filtration and treatment systems are essential to ensure that harvested rainwater is safe for its intended uses, particularly for potable purposes.
+                </li>
+                <li>
+                    Initial Costs: The initial cost of installing a rainwater harvesting system can be a barrier for some individuals or organizations. While long-term savings and benefits may outweigh the upfront investment, financial considerations may influence the decision to implement such systems.
+
+                </li>
+                <li>
+                    Maintenance: Regular maintenance is crucial to keep rainwater harvesting systems functioning effectively. This includes cleaning gutters, inspecting filters, and checking storage tanks for leaks or contamination. Neglecting maintenance can lead to reduced efficiency and potential health risks.
+                </li>
+                <li>
+                    Regulatory and Legal Issues: In some regions, rainwater harvesting may be subject to regulations or restrictions. It is important to understand local laws and guidelines related to rainwater collection and use to ensure compliance and avoid potential legal issues.
+                </li>
+            </ol>
+        </section><br>
+    <footer>
+        <section id="conclusion">
+            <h3>Conclusion</h3>
+            <p>Rainwater harvesting represents a viable and sustainable approach to managing water resources in an increasingly challenged world. By capturing and utilizing rainwater, we can conserve freshwater, reduce environmental impacts, and enhance resilience against water shortages. While there are challenges to address, the benefits of rainwater harvesting make it a valuable tool in the pursuit of sustainable water management. As we continue to confront global water issues, embracing and promoting rainwater harvesting can play a crucial role in ensuring a more secure and sustainable future.</p>
+        </section>
+    </footer>
     </main>
-    <Section id="benefits"> 
-        <h3>Benefits</h3>
-        <P>
-            1. Water Conservation: One of the most significant benefits of rainwater harvesting is its potential to conserve precious freshwater resources. By collecting rainwater from roofs or other surfaces, we reduce reliance on conventional water sources such as rivers, lakes, and groundwater. This not only alleviates pressure on these sources but also contributes to their preservation for future generations.
-
-2. Cost Savings: Rainwater harvesting systems can lead to substantial cost savings for households and businesses. Utilizing harvested rainwater for non-potable uses, such as irrigation and toilet flushing, reduces water bills. In some cases, the installation of rainwater harvesting systems may qualify for financial incentives or rebates, further enhancing cost-effectiveness.
-
-3. Environmental Impact: Harvesting rainwater helps reduce runoff and associated problems such as erosion, flooding, and pollution. By capturing rainwater before it enters stormwater systems, we can minimize the amount of polluted runoff that reaches water bodies. This reduces the risk of water contamination and protects aquatic ecosystems.
-
-4. Resilience and Self-Sufficiency: Rainwater harvesting enhances resilience and self-sufficiency, particularly in areas prone to water shortages or natural disasters. Having an independent water source can be crucial during droughts or emergencies when conventional supplies may be compromised. This independence also empowers communities to better manage their water resources and adapt to changing conditions.
-
-        </P>
-    </Section>
-    <Section id="RWH set up"> 
-        <h3>Rainwater Harvesting System Set-up</h3>
-        <img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs41050-021-00035-9/MediaObjects/41050_2021_35_Fig3_HTML.png">
-        <P>
-                       
-ROOF SURFACE
-GUTTEPR PROTECTION SCREENING
-GUTTER
-RAIN HEAD
-FIRST-FLUSH DIVERTER
-TANK SCREEN
-RAINWATER TANKS
-INSECT PROOF FLAP VALVE
-AUTO-FILL SYSTEM
-PUMP SYSTEM
-IRRIGATION FILTER
-WATER LEVEL INDICATOR
-Methods of Rainwater Harvesting
-</P>
-</Section>
-<Section id="methods">
-    <h3>Methods</h3>
-    <P>1. Rain Barrels: Rain barrels are a popular and accessible method for small-scale rainwater harvesting. Typically placed under downspouts, these barrels collect and store rainwater from rooftops. They are suitable for residential use and can be used for watering gardens, lawns, or washing vehicles.
-
-2. Cisterns: Cisterns are larger storage tanks designed for more extensive rainwater harvesting systems. They can be installed above or below ground and are used to store larger volumes of rainwater. Cisterns are often employed in agricultural or commercial settings, where substantial amounts of water are needed.
-
-3. Green Roofs: Green roofs, or living roofs, incorporate vegetation into building roofs to capture and utilize rainwater. The plants and soil on a green roof absorb and filter rainwater, which can then be collected and used for irrigation or other purposes. Green roofs also provide insulation and reduce the urban heat island effect.
-
-4. Permeable Pavements: Permeable pavements allow rainwater to pass through the surface and be absorbed into the ground. This method helps manage stormwater runoff and recharge groundwater supplies. It is often used in urban areas to reduce flooding and improve water infiltration.
-</P>
-</Section> 
-<Section id="Challenges">
-    <h3>Challenges</h3>
-    <p>1. Water Quality: One of the primary concerns with rainwater harvesting is ensuring water quality. Rainwater can be contaminated by debris, pollutants, or pathogens from collection surfaces. Effective filtration and treatment systems are essential to ensure that harvested rainwater is safe for its intended uses, particularly for potable purposes.
-
-2. Initial Costs: The initial cost of installing a rainwater harvesting system can be a barrier for some individuals or organizations. While long-term savings and benefits may outweigh the upfront investment, financial considerations may influence the decision to implement such systems.
-
-3. Maintenance: Regular maintenance is crucial to keep rainwater harvesting systems functioning effectively. This includes cleaning gutters, inspecting filters, and checking storage tanks for leaks or contamination. Neglecting maintenance can lead to reduced efficiency and potential health risks.
-
-4. Regulatory and Legal Issues: In some regions, rainwater harvesting may be subject to regulations or restrictions. It is important to understand local laws and guidelines related to rainwater collection and use to ensure compliance and avoid potential legal issues.</p>
-</Section>
-<Section id="conclusion">
-    <h3>Conclusion</h3>
-    <p>
-Rainwater harvesting represents a viable and sustainable approach to managing water resources in an increasingly challenged world. By capturing and utilizing rainwater, we can conserve freshwater, reduce environmental impacts, and enhance resilience against water shortages. While there are challenges to address, the benefits of rainwater harvesting make it a valuable tool in the pursuit of sustainable water management. As we continue to confront global water issues, embracing and promoting rainwater harvesting can play a crucial role in ensuring a more secure and sustainable future.</p>
-</Section>
-
-</main>
-<script src="JS script.js"></script>
+    <script src="JS script.js"></script>
 </body>
 </html>
